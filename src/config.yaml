@@ -1,0 +1,5 @@
+openai_api_key: "ENTER_YOUR_KEY_HERE"
+embedding_model: "text-embedding-3-large"
+chat_model: "gpt-4o-mini"
+chunk_size: 800
+chunk_overlap: 100
